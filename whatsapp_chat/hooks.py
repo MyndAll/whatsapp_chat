@@ -10,6 +10,8 @@ app_license = "unlicense"
 # ------------------
 from frappe import __version__ as frappe_version
 
+import utils.transport
+import utils.session
 is_frappe_above_v13 = int(frappe_version.split('.')[0]) > 13
 
 app_include_css = ['whatsapp_chat.bundle.css'] if is_frappe_above_v13 else [
