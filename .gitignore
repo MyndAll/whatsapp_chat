@@ -6,3 +6,4 @@ tags
 node_modules
 whatsapp_chat/public/dist/
 __pycache__
+config.bat
